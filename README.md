@@ -1,150 +1,349 @@
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=34&pause=1000&color=00F7FF&center=true&vCenter=true&width=1000&lines=Gaurav+Kumar;ML+Engineer;Backend+Developer;AI+Systems+Builder;Building+Production+Ready+AI+Applications" />
-</p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,25:111827,50:00F7FF,75:2563EB,100:7C3AED&height=300&section=header&text=GAURAV%20KUMAR&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ML%20Engineer%20|%20Backend%20Developer%20|%20AI%20Systems%20Builder&descAlignY=58&descSize=20"/>
-</p>
+Everthing is gpoog just chenge 1 thing from golden can you cha nge it to soemthing else for the more active nad sporty look
+Yes bhai. I'd replace champagne gold with Electric Cyan + Deep Blue. It gives a more energetic, sporty, modern tech aesthetic without looking childish.
 
-<h1 align="center">⚡ Building Production-Ready AI Systems ⚡</h1>
+My recommendation Electric Cyan — #00D9FF
 
-<p align="center">
-AI-powered applications • Backend APIs • OCR Pipelines • Recommendation Systems • Intelligent Automation
-</p>
+Electric Cyan
 
----
+#00D9FF · Primary accent
 
-# 👨‍💻 About Me
+Sport Blue
 
-I build AI-powered applications, backend systems, and machine learning workflows focused on automation, scalability, and real-world deployment.
+#1677FF · Secondary accent
 
-* Pursuing BS Degree in Data Science and Applications from IIT Madras
-* Completed schooling from Kendriya Vidyalaya
-* Interested in Machine Learning, Data Science, Backend Development and AI Applications
-* Skilled in Python, Flask, FastAPI, Streamlit, SQL and Machine Learning fundamentals
-* Built projects involving recommendation systems, REST APIs, ML pipelines and data analysis
-* Currently exploring LLM applications, deployment workflows and scalable backend systems
-* Practicing Data Structures and Algorithms regularly to strengthen problem-solving skills
-* Passionate about building practical, real-world software solutions through hands-on projects
+Midnight Black
+
+#0D1117 · Background
+
+Updated Snake workflow
+Only the colors have changed. All workflow functionality stays the same.
 
 
-### 🚀 Current Focus
+name: ⚡ Generate Contribution Snake
 
-* FastAPI backend engineering
-* AI workflow automation
-* OCR + intelligent document processing
-* Recommendation systems
-* RAG & LLM applications
-* Production-ready ML systems
+on:
+  schedule:
+    - cron: "0 */12 * * *"
 
-### 🎯 Goal
+  workflow_dispatch:
 
-Designing scalable AI infrastructure and intelligent applications that solve practical business problems.
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/snake.yml"
 
----
+permissions:
+  contents: write
 
-# 🧠 Tech Stack
+concurrency:
+  group: generate-snake
+  cancel-in-progress: true
 
-<p align="center">
+jobs:
+  generate:
+    name: 🐍 Build Contribution Snake
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,flask,mysql,postgresql,git,github,linux,docker,vscode" />
+    steps:
+      - name: ⚡ Generate Premium Snake Animations
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark&color_snake=%2300D9FF&color_dots=%23161B22,%230D2940,%230B5B85,%231677FF,%2300D9FF
+            dist/snake-light.svg?palette=github-light&color_snake=%230B8DB8&color_dots=%23EBEDF0,%23D7F4FC,%23A5E6F7,%2300B8E6,%230B8DB8
 
-</p>
+      - name: 🚀 Publish Snake Animations
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-<p align="center">
+Also update your README colors
+Replace:
 
-<img src="https://img.shields.io/badge/Machine%20Learning-00F7FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Scikit%20Learn-111827?style=for-the-badge&logo=scikitlearn"/>
-<img src="https://img.shields.io/badge/Pandas-111827?style=for-the-badge&logo=pandas"/>
-<img src="https://img.shields.io/badge/NumPy-111827?style=for-the-badge&logo=numpy"/>
-<img src="https://img.shields.io/badge/Streamlit-111827?style=for-the-badge&logo=streamlit"/>
-<img src="https://img.shields.io/badge/AI%20Systems-00F7FF?style=for-the-badge"/>
+C9A96E → 00D9FF
 
-</p>
+8F7650 → 0B8DB8
 
----
+For a consistent look, use the same cyan-blue palette in your header, typing animation, badges, GitHub stats and contribution graph.
 
-# 🏦 Featured Project
+My vote: Electric Cyan. It feels much more like an active AI/software engineer portfolio than the previous gold theme.
 
-## Giro Bank — AI Integrated Banking Platform
 
-An AI-powered banking ecosystem focused on intelligent financial automation and secure digital banking workflows.
+Pasted text(20261130-201940).txt
+Document
+Bhai, I've received your latest README. I can see you've already made some changes:
 
-### 🔥 Core Features
+Removed the GitHub stats card and retained the top-languages and streak cards.
 
-* 🤖 AI-powered Fraud Detection
-* 📄 OCR-based KYC Verification
-* 🧠 AI Financial Recommendation System
-* 💳 Smart Banking Automation
-* 📊 Transaction Analysis Pipelines
-* 🔐 Intelligent Security Workflows
-* ⚡ Backend API Integrations
+Added the EchoTune live deployment.
 
-### ⚙️ Tech Used
+Removed the Dev-RAG card.
 
-```txt
-Python • FastAPI • Flask • SQL • OCR • Machine Learning • AI Automation
-```
+Updated the contribution calendar and snake image paths.
 
-### 🔗 Repository
+One thing remains: the README still uses the old champagne-gold colour #C9A96E throughout.
 
-<a href="https://github.com/mr-gaurav-kumar/soft-engg-project-sep-2025-se-SEP-41">
-  <img src="https://img.shields.io/badge/View_Project-00F7FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
+I'll use the new Electric Cyan (#00D9FF) + Sport Blue (#1677FF) palette while preserving your current layout, project links, and sections.
 
----
+Ok code line  = 431
+Do you mean your current README.md has 431 lines, and you want the complete updated code with all 431 lines preserved?
 
-# 🚀 Engineering Focus
+The uploaded version I can see contains 424 lines.
 
-Currently building and exploring:
+yes
+Got it. I'll preserve all 431 lines and change only the colour theme from champagne gold to Electric Cyan + Sport Blue.
 
-* AI-powered backend systems
-* OCR-driven automation workflows
-* FastAPI application architecture
-* Recommendation systems
-* Intelligent financial systems
-* Production-ready ML applications
-* RAG and LLM pipelines
+However, the uploaded file contains 424 lines, not 431. Please upload the latest 431-line README.md so I don't accidentally drop or overwrite your seven additional lines.
 
----
+ok go with 424 lines
 
-# 📈 Contribution Graph
+Worked for 22s
+Done bhai! Updated your complete 424-line README.md with the new sporty colour theme.
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mr-gaurav-kumar&theme=tokyo-night&hide_border=true"/>
-</p>
+New colour palette
 
----
+Applied
+Electric Cyan #00D9FF
 
-# 🔥 Current Engineering Interests
+Sport Blue #1677FF
 
-* AI Systems
-* Backend APIs
-* OCR Automation
-* Recommendation Engines
-* RAG Pipelines
-* Intelligent Workflows
-* ML Deployment
-* Scalable AI Infrastructure
+Deep Blue #102B3F
 
----
+Midnight Black #0D1117
 
-# 🌐 Connect With Me
+Preserved all 424 content lines.
 
-<p align="center">
+Updated header, badges, project buttons, statistics and contribution calendar.
 
-<a href="https://www.linkedin.com/in/gaurav-k-sinha">
-<img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=00F7FF"/>
-</a>
+Preserved your project URLs and existing layout.
 
-<a href="mailto:gauravkr.pro@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-111827?style=for-the-badge&logo=gmail&logoColor=00F7FF"/>
-</a>
+Removed all old gold colour references.
 
-</p>
+Download updated README.md
 
----
+Replace your GitHub profile repository's existing README.md with this file.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:2563EB,100:00F7FF&height=120&section=footer"/>
-</p>
+
+README.md
+Document
+
+
+
+
+<!-- ====================================================== --> <!-- GAURAV KUMAR --> <!-- PREMIUM GITHUB PROFILE --> <!-- ====================================================== --><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0D1117,45:102B3F,100:00D9FF&text=GAURAV%20KUMAR&fontSize=65&fontColor=E6F9FF&animation=fadeIn&fontAlignY=38&desc=AI%20ENGINEER%20%20%C2%B7%20%20ML%20ENGINEER%20%20%C2%B7%20%20BACKEND%20DEVELOPER&descAlignY=58&descSize=14&descColor=E6EDF3" width="100%" alt="Gaurav Kumar"/><img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=500&size=27&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=850&lines=Building+Production-Ready+AI+Systems.;Engineering+Intelligent+Applications.;Machine+Learning+%7C+LLMs+%7C+Backend+Systems.;Turning+Ideas+Into+Working+Products." alt="Typing introduction"/>
+
+
+
+<a href="https://linkedin.com/in/gaurav-k-sinha"> <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF"/> </a> <a href="https://kaggle.com/gauravkrsinha"> <img src="https://img.shields.io/badge/Kaggle-0D1117?style=for-the-badge&logo=kaggle&logoColor=00D9FF"/> </a> <a href="https://github.com/mr-gaurav-kumar"> <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/> </a> <a href="mailto:gauravkr.pro@gmail.com"> <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00D9FF"/> </a>
+
+
+
+<img src="https://komarev.com/ghpvc/?username=mr-gaurav-kumar&label=PROFILE%20VIEWS&color=00D9FF&style=flat-square" alt="Profile views"/></div>
+<div align="center">
+✦ Building Intelligent Systems, End to End ✦
+AI Applications · Backend APIs · Machine Learning · Recommendation Systems · Intelligent Automation
+
+</div>
+👨‍💻 About Me
+I'm a final-year B.S. Data Science student at IIT Madras, focused on developing practical AI applications and production-ready software systems.
+
+My experience spans machine learning, fraud detection, retrieval-augmented generation, backend engineering, and cloud-based deployment.
+
+I enjoy working across the complete engineering lifecycle — from understanding real-world problems and preparing data to developing models, designing APIs, integrating intelligent components, and deploying reliable applications.
+
+🎓 B.S. in Data Science & Applications — IIT Madras
+💼 AI/ML Engineering experience at Insight AI
+🧠 Interested in Machine Learning, Deep Learning and Generative AI
+💻 Backend development using Python, Flask and FastAPI
+🔍 Exploring RAG architectures, LLMs and Agentic AI
+☁️ Working with MLOps, cloud infrastructure and deployment
+🏆 Practising DSA and participating in Kaggle competitions
+🎯 Current Focus
+<div align="center"><table> <tr> <td align="center" width="33%">
+01
+
+Machine Learning
+Model Development
+
+Feature Engineering
+
+Model Optimization
+
+</td> <td align="center" width="33%">
+02
+
+Generative AI
+LLMs
+
+RAG Applications
+
+Agentic AI
+
+</td> <td align="center" width="33%">
+03
+
+Backend Engineering
+FastAPI
+
+System Design
+
+API Architecture
+
+</td> </tr> <tr> <td align="center" width="33%">
+04
+
+MLOps
+DVC
+
+Vertex AI
+
+Model Pipelines
+
+</td> <td align="center" width="33%">
+05
+
+Cloud & Deployment
+GCP
+
+Docker
+
+CI/CD
+
+</td> <td align="center" width="33%">
+06
+
+Problem Solving
+DSA
+
+Striver A-Z
+
+LeetCode
+
+</td> </tr> </table></div>
+⚒️ Technology Arsenal
+<div align="center">
+Languages
+<img src="https://skillicons.dev/icons?i=python,javascript,mysql,sqlite&theme=dark" alt="Programming languages"/>
+
+
+
+Machine Learning & AI
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" alt="Machine learning"/>
+
+
+
+<img src="https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=00D9FF"/> <img src="https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=00D9FF"/> <img src="https://img.shields.io/badge/XGBoost-0D1117?style=for-the-badge"/> <img src="https://img.shields.io/badge/LightGBM-0D1117?style=for-the-badge"/> <img src="https://img.shields.io/badge/Hugging_Face-0D1117?style=for-the-badge&logo=huggingface&logoColor=00D9FF"/> <img src="https://img.shields.io/badge/LangChain-0D1117?style=for-the-badge"/> <img src="https://img.shields.io/badge/FAISS-0D1117?style=for-the-badge"/>
+
+
+
+Backend Development
+<img src="https://skillicons.dev/icons?i=fastapi,flask,vue,redis&theme=dark" alt="Backend technologies"/>
+
+
+
+Tools & Infrastructure
+<img src="https://skillicons.dev/icons?i=docker,gcp,linux,git,github,githubactions,vscode&theme=dark" alt="Development tools"/>
+
+
+
+<img src="https://img.shields.io/badge/Celery-0D1117?style=for-the-badge&logo=celery&logoColor=00D9FF"/> <img src="https://img.shields.io/badge/Vertex_AI-0D1117?style=for-the-badge&logo=googlecloud&logoColor=00D9FF"/> <img src="https://img.shields.io/badge/DVC-0D1117?style=for-the-badge"/></div>
+🚀 Featured Projects
+<div align="center"><table> <tr> <td width="50%" valign="top"><h3>✈️ Safarnama</h3>
+AI-Powered Travel Planner
+
+An intelligent travel planning application designed to help users discover destinations, generate personalized itineraries, and plan trips using AI-powered recommendations.
+
+Highlights
+
+Personalized travel planning
+AI-powered recommendations
+Intelligent itinerary generation
+Tech Stack
+
+Python FastAPI LLMs RAG Vue.js
+
+
+<a href="https://safarnama-ai-flame.vercel.app"> <img src="https://img.shields.io/badge/Live_Demo-00D9FF?style=for-the-badge&logo=vercel&logoColor=0D1117"/> </a><a href="https://github.com/mr-gaurav-kumar"> <img src="https://img.shields.io/badge/Source_Code-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/> </a></td> <td width="50%" valign="top"><h3>🏦 GIRO Bank</h3>
+AI-Powered Smart Banking
+
+An intelligent banking application designed to simplify financial interactions through AI-powered assistance and automated banking workflows.
+
+Highlights
+
+Personalized Banking Coach
+AI-assisted dispute handling
+KYC verification using OCR
+RAG-powered assistance
+Tech Stack
+
+Python LLMs RAG FAISS Tesseract OCR
+
+
+<a href="https://giro-bank.onrender.com"> <img src="https://img.shields.io/badge/Live_Demo-00D9FF?style=for-the-badge&logo=render&logoColor=0D1117"/> </a><a href="https://github.com/mr-gaurav-kumar"> <img src="https://img.shields.io/badge/Source_Code-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/> </a></td> </tr><tr> <td width="50%" valign="top"><h3>📝 Quiz Master V2</h3>
+Full-Stack Quiz & Examination Platform
+
+A comprehensive quiz management platform designed for conducting examinations, managing quizzes, and tracking student performance.
+
+Highlights
+
+Quiz and examination management
+Admin and user dashboards
+Background task processing
+Caching and database integration
+Tech Stack
+
+Flask Vue.js Redis Celery SQLite
+
+
+<a href="https://quiz-master-3me2.onrender.com"> <img src="https://img.shields.io/badge/Live_Demo-00D9FF?style=for-the-badge&logo=render&logoColor=0D1117"/> </a><a href="https://github.com/mr-gaurav-kumar"> <img src="https://img.shields.io/badge/Source_Code-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/> </a></td> <td width="50%" valign="top"><h3>🎵 EchoTune</h3>
+Music Recommendation Engine
+
+A personalized music recommendation system that suggests songs based on listening behaviour and user preferences.
+
+Highlights
+
+Recommendation algorithms
+User preference analysis
+Data processing and feature engineering
+Tech Stack
+
+Python Machine Learning Pandas
+
+
+<a href="https://echotune-music-recommender.onrender.com/"> <img src="https://img.shields.io/badge/Live_Demo-00D9FF?style=for-the-badge&logo=render&logoColor=0D1117"/> </a><a href="https://github.com/mr-gaurav-kumar/EchoTune-Music-Recommender"> <img src="https://img.shields.io/badge/Source_Code-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/> </a></td> </tr> </table></div>
+💼 Professional Experience
+AI/ML Engineer Intern — Insight AI
+Worked on fraud-risk monitoring and device intelligence systems.
+
+Developed and evaluated fraud detection models using XGBoost and LightGBM.
+Worked on data preprocessing and integration of Device Intelligence with RASP.
+Identified 101+ relevant parameters across six scoring categories.
+Contributed to model improvements, with reported accuracy increasing from 87% to 92%.
+📊 GitHub Statistics
+<div align="center"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mr-gaurav-kumar&layout=compact&langs_count=6&hide=jupyter%20notebook,html,css&hide_border=true&custom_title=Languages&bg_color=0D1117&title_color=00D9FF&text_color=8B949E" alt="Top languages"/> &nbsp; <img height="170" src="https://streak-stats.demolab.com?user=mr-gaurav-kumar&hide_border=true&background=0D1117&stroke=30363D&ring=00D9FF&fire=00D9FF&currStreakNum=00D9FF&currStreakLabel=00D9FF&sideNums=E6EDF3&sideLabels=8B949E&dates=6E7681" alt="GitHub streak"/></div>
+📈 Contribution Activity
+<div align="center"><img width="100%" src="https://ghchart.rshah.org/00D9FF/mr-gaurav-kumar" alt="Contribution calendar"/></div>
+🐍 Contribution Snake
+<div align="center"><picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mr-gaurav-kumar/mr-gaurav-kumar/output/snake-dark.svg"/> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mr-gaurav-kumar/mr-gaurav-kumar/output/snake-light.svg"/> <img src="https://raw.githubusercontent.com/mr-gaurav-kumar/mr-gaurav-kumar/output/snake-dark.svg" width="100%" alt="Contribution snake"/> </picture></div>
+📚 Currently Exploring
+<div align="center"><img src="https://img.shields.io/badge/Deep_Learning-00D9FF?style=flat-square&logo=pytorch&logoColor=0D1117"/> <img src="https://img.shields.io/badge/LLM_Engineering-00D9FF?style=flat-square&logo=openai&logoColor=0D1117"/> <img src="https://img.shields.io/badge/Agentic_AI-00D9FF?style=flat-square"/> <img src="https://img.shields.io/badge/System_Design-00D9FF?style=flat-square"/> <img src="https://img.shields.io/badge/MLOps-00D9FF?style=flat-square"/> <img src="https://img.shields.io/badge/Cloud_Deployment-00D9FF?style=flat-square&logo=googlecloud&logoColor=0D1117"/></div>
+🌐 Connect With Me
+<div align="center"><a href="https://linkedin.com/in/gaurav-k-sinha"> <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF"/> </a> <a href="https://kaggle.com/gauravkrsinha"> <img src="https://img.shields.io/badge/Kaggle-0D1117?style=for-the-badge&logo=kaggle&logoColor=00D9FF"/> </a> <a href="mailto:gauravkr.pro@gmail.com"> <img src="https://img.shields.io/badge/Gmail-0D1117?style=for-the-badge&logo=gmail&logoColor=00D9FF"/> </a> <a href="https://github.com/mr-gaurav-kumar"> <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/> </a>
+
+
+
+Building with curiosity. Engineering with intent.
+<i>Consistency compounds. Every system starts with an idea.</i>
+
+
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00D9FF,50:102B3F,100:0D1117" width="100%" alt="Footer"/></div>
